@@ -361,16 +361,43 @@ article > footer.entry-meta {
   margin: 0 0 1rem 0;
 }
 
-.npc-hero p:last-child {
-  margin-bottom: 0;
-}
-
 .npc-hero dl {
   display: grid;
   grid-template-columns: max-content 1fr;
   gap: 0.25rem 1rem;
   margin: 0 0 1rem 0;
   font-size: 1.1rem;
+}
+
+.npc-hero > :last-child {
+  margin-bottom: 0;
+}
+
+.npc-hero-cup {
+  float: right;
+  width: 240px;
+  height: auto;
+  /* Crop the white line down each side of the photo */
+  aspect-ratio: 296 / 224;
+  object-fit: cover;
+  margin: 0 0 1rem 1.5rem;
+  border-radius: 6px;
+}
+
+.npc-hero::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+@media (max-width: 480px) {
+  .npc-hero-cup {
+    float: none;
+    display: block;
+    width: 100%;
+    max-width: 300px;
+    margin: 0 auto 1rem;
+  }
 }
 
 .npc-hero dt {

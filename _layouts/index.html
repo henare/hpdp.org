@@ -2,6 +2,22 @@
 layout: default
 ---
 
+<section class="npc-hero">
+	<img class="npc-hero-cup" src="/wp-content/uploads/2011/10/Nick_Power_Cup-300x224.jpg" alt="The Nick Power Cup, a silver chook on a wooden base engraved &quot;The Nick Power Cup 1952 – 1998&quot;" width="300" height="224">
+	<h2>The Nick Power Cup</h2>
+	<p>
+		The Nick Power Cup is a pool comp held each year in memory of Nick Power.
+		The winner takes home the illustrious Chook and adds their name to its
+		storied history.
+	</p>
+	<dl>
+		<dt>Where</dt>
+		<dd>Sydney's inner west</dd>
+		<dt>When</dt>
+		<dd>Every year, around November</dd>
+	</dl>
+</section>
+
 {% assign npc_2026_page = site.pages | where: "url", "/results/2026/npc/" | first %}
 <section class="npc-results-home">
 	{% include npc_results_section.html results=site.data.npc2026 year=npc_2026_page.year start_date=npc_2026_page.start_date end_date=npc_2026_page.end_date show_link=true %}
