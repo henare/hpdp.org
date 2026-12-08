@@ -18,8 +18,6 @@ layout: default
 	<p>I look forward to seeing you all soon!!</p>
 </section>
 
-{% include stop_press_npc_2026.html %}
-
 {% assign npc_2026_page = site.pages | where: "url", "/results/2026/npc/" | first %}
 <section class="npc-results-home">
 	{% include npc_results_section.html results=site.data.npc2026 year=npc_2026_page.year start_date=npc_2026_page.start_date end_date=npc_2026_page.end_date show_link=true %}
