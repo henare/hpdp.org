@@ -1,0 +1,58 @@
+---
+layout: results_base
+title: All-Time Nick Power Cup Player Stats
+description: "Every Nick Power Cup player's all-time stats, from 2004 to today: nights played, points, wins, podiums and perfect nights."
+---
+
+<h1>All-Time Player Stats</h1>
+
+<a href="/results/" class="back-link">← Back to all years</a>
+
+<ul class="player-records">
+  {% for record in site.data.player_records %}
+  <li>
+    <span class="player-record-label">{{ record.label }}</span>
+    <span class="player-record-names">{{ record.names | join: ", " }}</span>
+    <span class="player-record-value">{{ record.value }}</span>
+  </li>
+  {% endfor %}
+</ul>
+
+<div class="npc-table-wrapper">
+  <table id="player-stats" class="sortable">
+    <thead>
+      <tr>
+        <th data-sort="text">Player</th>
+        <th data-sort="number" aria-sort="descending">Points</th>
+        <th data-sort="number">Years</th>
+        <th data-sort="number">Nights</th>
+        <th data-sort="number" title="Average points per night">Avg</th>
+        <th data-sort="number">Wins</th>
+        <th data-sort="number" title="Top three finishes">Podiums</th>
+        <th data-sort="number" title="Nights scoring 40, the most possible">40s</th>
+        <th data-sort="number" title="Best total for one year">Best</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for player in site.data.players %}
+      <tr>
+        <td>{{ player.name }}</td>
+        <td>{{ player.points }}</td>
+        <td>{{ player.years }}</td>
+        <td>{{ player.nights }}</td>
+        <td>{{ player.average }}</td>
+        <td>{{ player.wins }}</td>
+        <td>{{ player.podiums }}</td>
+        <td>{{ player.perfect_nights }}</td>
+        <td>{{ player.best_total }} <span class="player-best-year">({{ player.best_year }})</span></td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+
+<p class="player-stats-notes">
+  Stats cover every Nick Power Cup with recorded results, from 2004 onwards.
+  Wins also count cups from 1998 to 2003 where we can match the winner to a
+  player here. Click a column heading to sort.
+</p>

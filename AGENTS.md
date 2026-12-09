@@ -12,6 +12,8 @@ Results usually arrive as a scanned bracket sheet (PDF) for one week of the comp
 - `results/index.html`: add a row for the year at the top. Put "In progress" in the winner column until the comp finishes, then the winner's full name.
 - `_layouts/index.html`: point the home page results section at the current year's data and page. When the comp finishes, update the champion banner in the hero (`npc-hero-champion`) with the winner's full name, the year, the link to that year's NPC page and their total.
 
+The all-time player stats page (`/results/players/`) is built from these CSVs by `_plugins/player_stats.rb`, so it updates on its own. If a player appears under a new spelling or nickname, add a row to `_data/player_aliases.csv` mapping it to the name they're usually recorded under.
+
 Build with `docker compose run --rm jekyll bundle exec jekyll build` and check the generated pages in `_site/`.
 
 ### Reading the bracket sheet

@@ -338,3 +338,100 @@
   content: " ▼";
   visibility: visible;
 }
+
+/* All-time player stats */
+.player-records {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 0.75rem;
+  margin: 1rem 0;
+  padding: 0;
+}
+
+.player-records li {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 0.75rem 1rem;
+  background-color: var(--pool-table-green);
+  color: white;
+  border-radius: 6px;
+  text-align: center;
+}
+
+.player-record-label {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  opacity: 0.85;
+}
+
+.player-record-names {
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.player-record-value {
+  font-size: 1.75rem;
+  font-weight: bold;
+  color: #f5d76e;
+}
+
+.player-best-year {
+  color: #777;
+  font-size: 0.85em;
+}
+
+.player-stats-notes {
+  color: #555;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.results-content #player-stats {
+  font-size: 0.9rem;
+}
+
+.results-content #player-stats th,
+.results-content #player-stats td {
+  padding: 0.45rem 0.6rem;
+  white-space: nowrap;
+}
+
+.results-content #player-stats th {
+  font-size: 0.75rem;
+}
+
+/* Link from the results page to the all-time player stats */
+.results-content a.player-stats-promo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 1rem 0 1.5rem;
+  padding: 0.75rem 1rem;
+  background-color: rgba(255, 255, 255, 0.6);
+  border: 1px solid #d0d0d0;
+  border-left: 4px solid var(--pool-table-green);
+  border-radius: 4px;
+  color: #444;
+  text-decoration: none;
+  transition: background-color 0.2s;
+}
+
+.results-content a.player-stats-promo:hover {
+  background-color: #e8f5e9;
+  color: #444;
+  text-decoration: none;
+}
+
+.player-stats-promo strong {
+  display: block;
+  color: var(--pool-table-green);
+}
+
+.player-stats-promo-icon {
+  flex: none;
+  font-size: 1.75rem;
+  line-height: 1;
+}
