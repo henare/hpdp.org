@@ -17,4 +17,47 @@ document.addEventListener('DOMContentLoaded', function() {
     });
   });
 });
+
+// Sort tables with class "sortable" by clicking a header that has data-sort.
+// Numbers sort highest first on the first click, text A–Z. Cells with no number
+// (or, for text, no letters, like the 🦠 years) always go last.
+document.addEventListener('DOMContentLoaded', function() {
+  document.querySelectorAll('table.sortable').forEach(function(table) {
+    const headers = table.querySelectorAll('th[data-sort]');
+    const tbody = table.tBodies[0];
+
+    headers.forEach(function(header) {
+      const column = header.cellIndex;
+      const numeric = header.dataset.sort === 'number';
+
+      header.tabIndex = 0;
+      header.addEventListener('keydown', function(event) {
+        if (event.key === 'Enter' || event.key === ' ') {
+          event.preventDefault();
+          header.click();
+        }
+      });
+
+      header.addEventListener('click', function() {
+        const current = header.getAttribute('aria-sort');
+        const descending = current ? current === 'ascending' : numeric;
+
+        headers.forEach(function(h) { h.removeAttribute('aria-sort'); });
+        header.setAttribute('aria-sort', descending ? 'descending' : 'ascending');
+
+        const rows = Array.from(tbody.rows);
+        rows.sort(function(a, b) {
+          const x = a.cells[column].textContent.trim();
+          const y = b.cells[column].textContent.trim();
+          const xEmpty = numeric ? isNaN(parseFloat(x)) : !/\p{L}/u.test(x);
+          const yEmpty = numeric ? isNaN(parseFloat(y)) : !/\p{L}/u.test(y);
+          if (xEmpty || yEmpty) return xEmpty - yEmpty;
+          const order = numeric ? parseFloat(x) - parseFloat(y) : x.localeCompare(y);
+          return descending ? -order : order;
+        });
+        rows.forEach(function(row) { tbody.appendChild(row); });
+      });
+    });
+  });
+});
 </script>

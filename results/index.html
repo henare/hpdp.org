@@ -6,11 +6,12 @@ description: Every year of HPDP pool comp and Nick Power Cup results, from 2002 
 
 <td rowspan="32" nowrap valign="top">
   <h1>Pool Comp Results</h1>
-  <table id="home-leader-board">
+  <table id="home-leader-board" class="sortable">
     <thead>
       <tr>
-        <th>Year</th>
-        <th>NPC Winner</th>
+        <th data-sort="number" aria-sort="descending">Year</th>
+        <th data-sort="text">NPC Winner</th>
+        <th data-sort="number">Total</th>
       </tr>
     </thead>
     <tbody>
@@ -19,120 +20,140 @@ description: Every year of HPDP pool comp and Nick Power Cup results, from 2002 
           <p><a href="2026/npc/">2026</a></p>
         </td>
         <td>Marcus Booth</td>
+        <td>{{ site.data.npc2026.first.total }}</td>
       </tr>
       <tr data-href="2025/npc/">
         <td>
           <p><a href="2025/npc/">2025</a></p>
         </td>
         <td>David Campbell</td>
+        <td>{{ site.data.npc2025.first.total }}</td>
       </tr>
       <tr data-href="2024/npc/">
         <td>
           <p><a href="2024/npc/">2024</a></p>
         </td>
         <td>Dean Smith</td>
+        <td>{{ site.data.npc2024.first.total }}</td>
       </tr>
       <tr data-href="2023/npc/">
         <td>
           <p><a href="2023/npc/">2023</a></p>
         </td>
         <td>David Campbell</td>
+        <td>{{ site.data.npc2023.first.total }}</td>
       </tr>
       <tr data-href="2022/npc/">
         <td>
           <p><a href="2022/npc/">2022</a></p>
         </td>
         <td>David Campbell</td>
+        <td>{{ site.data.npc2022.first.total }}</td>
       </tr>
       <tr>
         <td>
           <p><span style="color: silver" title="COVID">2021</span></p>
         </td>
         <td>🦠</td>
+        <td></td>
       </tr>
       <tr>
         <td>
           <p><span style="color: silver" title="COVID">2020</span></p>
         </td>
         <td>🦠</td>
+        <td></td>
       </tr>
       <tr data-href="2019/npc/">
         <td>
           <p><a href="2019/npc/">2019</a></p>
         </td>
         <td>David Campbell</td>
+        <td>{{ site.data.npc2019.first.total }}</td>
       </tr>
       <tr data-href="2018/npc/">
         <td>
           <p><a href="2018/npc/">2018</a></p>
         </td>
         <td>Alex Gordon</td>
+        <td>{{ site.data.npc2018.first.total }}</td>
       </tr>
       <tr data-href="2017/npc/">
         <td>
           <p><a href="2017/npc/">2017</a></p>
         </td>
         <td>Garth Thomas</td>
+        <td>{{ site.data.npc2017.first.total }}</td>
       </tr>
       <tr data-href="2016/npc/">
         <td>
           <p><a href="2016/npc/">2016</a></p>
         </td>
         <td>Dean Smith</td>
+        <td>{{ site.data.npc2016.first.total }}</td>
       </tr>
       <tr data-href="2015/npc/">
         <td>
           <p><a href="2015/npc/">2015</a></p>
         </td>
         <td>Phil Piotrowski</td>
+        <td>{{ site.data.npc2015.first.total }}</td>
       </tr>
       <tr data-href="2014/npc/">
         <td>
           <p><a href="2014/npc/">2014</a></p>
         </td>
         <td>Henare Degan</td>
+        <td>{{ site.data.npc2014.first.total }}</td>
       </tr>
       <tr data-href="2013/npc/">
         <td>
           <p><a href="2013/npc/">2013</a></p>
         </td>
         <td>Phil Piotrowski</td>
+        <td>{{ site.data.npc2013.first.total }}</td>
       </tr>
       <tr data-href="2012/npc/">
         <td>
           <p><a href="2012/npc/">2012</a></p>
         </td>
         <td>Henare Degan</td>
+        <td>{{ site.data.npc2012.first.total }}</td>
       </tr>
       <tr data-href="2011/npc/">
         <td>
           <p><a href="2011/npc/">2011</a></p>
         </td>
         <td>Lee Forster</td>
+        <td>{{ site.data.npc2011.first.total }}</td>
       </tr>
       <tr data-href="2010/npc/">
         <td>
           <p><a href="2010/npc/">2010</a></p>
         </td>
         <td>Peter Teutenberg</td>
+        <td>{{ site.data.npc2010.first.total }}</td>
       </tr>
       <tr data-href="2009/npc/">
         <td>
           <p><a href="2009/npc/">2009</a></p>
         </td>
         <td>Paul Z</td>
+        <td>{{ site.data.npc2009.first.total }}</td>
       </tr>
       <tr data-href="2008/npc/">
         <td>
           <p><a href="2008/npc/">2008</a></p>
         </td>
         <td>Phil Ryan</td>
+        <td>{{ site.data.npc2008.first.total }}</td>
       </tr>
       <tr data-href="2007/npc/">
         <td>
           <p><a href="2007/npc/">2007</a></p>
         </td>
         <td>Peter Teutenberg</td>
+        <td>{{ site.data.npc2007.first.total }}</td>
       </tr>
       <tr>
         <td>
@@ -141,18 +162,21 @@ description: Every year of HPDP pool comp and Nick Power Cup results, from 2002 
           </p>
         </td>
         <td>🥴</td>
+        <td></td>
       </tr>
       <tr data-href="2005/npc/">
         <td>
           <p><a href="2005/npc/">2005</a></p>
         </td>
         <td>Ben Spiers</td>
+        <td>{{ site.data.npc2005.first.total }}</td>
       </tr>
       <tr data-href="2004/npc/">
         <td>
           <p><a href="2004/npc/">2004</a></p>
         </td>
         <td>Phil Ryan</td>
+        <td>{{ site.data.npc2004.first.total }}</td>
       </tr>
       <tr>
         <td>
@@ -163,6 +187,7 @@ description: Every year of HPDP pool comp and Nick Power Cup results, from 2002 
           </p>
         </td>
         <td>Phil Ryan</td>
+        <td></td>
       </tr>
       <tr>
         <td>
@@ -173,6 +198,7 @@ description: Every year of HPDP pool comp and Nick Power Cup results, from 2002 
           </p>
         </td>
         <td>Justin Wallace</td>
+        <td></td>
       </tr>
       <tr>
         <td>
@@ -183,6 +209,7 @@ description: Every year of HPDP pool comp and Nick Power Cup results, from 2002 
           </p>
         </td>
         <td>Peter Teutenberg</td>
+        <td></td>
       </tr>
       <tr>
         <td>
@@ -193,6 +220,7 @@ description: Every year of HPDP pool comp and Nick Power Cup results, from 2002 
           </p>
         </td>
         <td>Robbie Delaney</td>
+        <td></td>
       </tr>
       <tr>
         <td>
@@ -203,6 +231,7 @@ description: Every year of HPDP pool comp and Nick Power Cup results, from 2002 
           </p>
         </td>
         <td>Dean Smith</td>
+        <td></td>
       </tr>
       <tr>
         <td>
@@ -213,6 +242,7 @@ description: Every year of HPDP pool comp and Nick Power Cup results, from 2002 
           </p>
         </td>
         <td>Benjamin Farrawell</td>
+        <td></td>
       </tr>
     </tbody>
   </table>

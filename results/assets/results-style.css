@@ -311,3 +311,30 @@
     background-color: inherit;
   }
 }
+
+/* Sortable table headers */
+.results-content table.sortable th[data-sort] {
+  cursor: pointer;
+  user-select: none;
+}
+
+.results-content table.sortable th[data-sort]:hover {
+  text-decoration: underline;
+}
+
+/* Every sortable header keeps room for the arrow, so column widths stay put
+   when the sorted column changes. */
+.results-content table.sortable th[data-sort]::after {
+  content: " ▼";
+  visibility: hidden;
+}
+
+.results-content table.sortable th[aria-sort="ascending"]::after {
+  content: " ▲";
+  visibility: visible;
+}
+
+.results-content table.sortable th[aria-sort="descending"]::after {
+  content: " ▼";
+  visibility: visible;
+}
