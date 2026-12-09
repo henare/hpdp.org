@@ -10,7 +10,7 @@ Results usually arrive as a scanned bracket sheet (PDF) for one week of the comp
 - `results/YYYY/npc/index.html`: the NPC page for the year. Copy the previous year's page and set `year`, `start_date` and `end_date` (format `d/m/yy`).
 - `results/YYYY/index.html`: the ladder page for the year. Copy the previous year's page.
 - `results/index.html`: add a row for the year at the top. Put "In progress" in the winner column until the comp finishes, then the winner's full name.
-- `_layouts/index.html`: point the home page results section at the current year's data and page.
+- `_layouts/index.html`: point the home page results section at the current year's data and page. When the comp finishes, update the champion banner in the hero (`npc-hero-champion`) with the winner's full name, the year, the link to that year's NPC page and their total.
 
 Build with `docker compose run --rm jekyll bundle exec jekyll build` and check the generated pages in `_site/`.
 

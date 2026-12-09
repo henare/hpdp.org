@@ -373,6 +373,34 @@ article > footer.entry-meta {
   margin-bottom: 0;
 }
 
+.npc-hero-champion {
+  clear: both;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 1.25rem;
+  background-color: rgba(0, 0, 0, 0.25);
+  border: 2px solid #d4af37;
+  border-radius: 6px;
+  font-size: 1.1rem;
+}
+
+.npc-hero-champion strong {
+  display: block;
+  font-size: 1.35rem;
+  color: #f5d76e;
+}
+
+.npc-hero-champion a {
+  color: white;
+  text-decoration: underline;
+}
+
+.npc-hero-champion-trophy {
+  font-size: 2.5rem;
+  line-height: 1;
+}
+
 .npc-hero-cup {
   float: right;
   width: 240px;
