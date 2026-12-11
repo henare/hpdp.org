@@ -1,5 +1,9 @@
 # Agent notes for hpdp.org
 
+## Commits
+
+Commit as you go on work we've agreed to proceed with, one commit per change, rather than leaving everything uncommitted until the end. Speculative or exploratory work can stay uncommitted until we decide to keep it.
+
 ## Adding Nick Power Cup (NPC) results
 
 Results usually arrive as a scanned bracket sheet (PDF) for one week of the comp.
@@ -14,7 +18,7 @@ Results usually arrive as a scanned bracket sheet (PDF) for one week of the comp
 
 The all-time player stats page (`/results/players/`) is built from these CSVs by `_plugins/player_stats.rb`, so it updates on its own. If a player appears under a new spelling or nickname, add a row to `_data/player_aliases.csv` mapping it to the name they're usually recorded under.
 
-Build with `docker compose run --rm jekyll bundle exec jekyll build` and check the generated pages in `_site/`.
+Build with `docker compose run --rm jekyll bundle exec jekyll build` (run `docker compose run --rm jekyll npm ci` first if `node_modules` is missing) and check the generated pages in `_site/`.
 
 ### Reading the bracket sheet
 

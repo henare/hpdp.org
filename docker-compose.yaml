@@ -1,7 +1,12 @@
 services:
   jekyll:
-    image: jekyll/jekyll:4.2.2
+    build: .
     command: bundle exec jekyll serve --watch --host 0.0.0.0
+    # Run as you, so _site and node_modules aren't owned by root
+    user: "${UID:-1000}:${GID:-1000}"
+    environment:
+      BUNDLE_PATH: /usr/local/bundle
+      HOME: /tmp
     ports:
       - '4000:4000'
     volumes:

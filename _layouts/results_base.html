@@ -8,12 +8,16 @@ layout: default
 </div>
 
 <script>
-// Make table rows with data-href clickable
+// Clicking anywhere in a table row with class "row-link" follows the first
+// link in the row.
 document.addEventListener('DOMContentLoaded', function() {
-  const rows = document.querySelectorAll('tr[data-href]');
+  const rows = document.querySelectorAll('tr.row-link');
   rows.forEach(function(row) {
-    row.addEventListener('click', function() {
-      window.location.href = row.getAttribute('data-href');
+    const link = row.querySelector('a[href]');
+    if (!link) return;
+    row.addEventListener('click', function(event) {
+      if (event.target.closest('a')) return;
+      link.click();
     });
   });
 });
