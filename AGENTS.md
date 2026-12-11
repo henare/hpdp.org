@@ -1,5 +1,9 @@
 # Agent notes for hpdp.org
 
+## Commits
+
+Commit as you go on work we've agreed to proceed with, one commit per change, rather than leaving everything uncommitted until the end. Speculative or exploratory work can stay uncommitted until we decide to keep it.
+
 ## Adding Nick Power Cup (NPC) results
 
 Results usually arrive as a scanned bracket sheet (PDF) for one week of the comp.
