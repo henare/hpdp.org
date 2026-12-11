@@ -1,0 +1,8 @@
+{
+  "name": "hpdp.org",
+  "private": true,
+  "description": "Browser libraries served by the site. _plugins/pdfjs.rb copies pdf.js into _site at build time.",
+  "dependencies": {
+    "pdfjs-dist": "6.5.438"
+  }
+}
