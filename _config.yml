@@ -61,4 +61,5 @@ exclude:
   - vendor/ruby/
   - docker-compose.yaml
   - Dockerfile
+  - netlify.toml
   - .gitkeep

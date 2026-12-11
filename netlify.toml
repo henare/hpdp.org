@@ -1,0 +1,9 @@
+# Netlify installs npm packages (pdf.js) and gems before running the command.
+# Keep the Ruby and Node versions in step with the Dockerfile.
+[build]
+  command = "bundle exec jekyll build"
+  publish = "_site"
+
+[build.environment]
+  RUBY_VERSION = "3.4"
+  NODE_VERSION = "26"

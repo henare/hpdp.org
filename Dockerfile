@@ -1,3 +1,5 @@
+# Local development image. Keep the Ruby and Node versions in step with
+# netlify.toml, which sets them for the production build.
 FROM ruby:3.4-alpine
 
 # build-base compiles the gems without prebuilt binaries (eventmachine,

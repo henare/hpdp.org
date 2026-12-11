@@ -37,6 +37,8 @@ docker compose run --rm jekyll bundle install
 docker compose run --rm jekyll bundle update
 ```
 
+The `Dockerfile` sets the Ruby and Node versions for local builds and `netlify.toml` sets them for Netlify, so change both together. Run `docker compose build` after changing the `Dockerfile`.
+
 pdf.js comes from the `pdfjs-dist` npm package. `_plugins/pdfjs.rb` copies it from `node_modules` to `/assets/pdfjs/` when the site builds, so updating it is a change to `package.json` and `package-lock.json` only.
 
 ## Site Structure
