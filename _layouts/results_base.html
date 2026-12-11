@@ -8,12 +8,16 @@ layout: default
 </div>
 
 <script>
-// Make table rows with data-href clickable
+// Make table rows with data-href clickable. Only follow links within this site,
+// so a data-href can't run a javascript: URL.
 document.addEventListener('DOMContentLoaded', function() {
   const rows = document.querySelectorAll('tr[data-href]');
   rows.forEach(function(row) {
     row.addEventListener('click', function() {
-      window.location.href = row.getAttribute('data-href');
+      const url = new URL(row.getAttribute('data-href'), window.location.href);
+      if (url.origin === window.location.origin) {
+        window.location.assign(url.pathname + url.search + url.hash);
+      }
     });
   });
 });
